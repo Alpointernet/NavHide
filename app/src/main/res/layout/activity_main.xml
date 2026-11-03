@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0F172A"
+    android:background="#121212"
     android:fillViewport="true">
 
     <LinearLayout
@@ -17,19 +17,19 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="NavHide"
-            android:textColor="#F8FAFC"
+            android:textColor="#FFFFFF"
             android:textSize="28sp"
             android:textStyle="bold"
             android:layout_marginTop="20dp"
             android:layout_marginBottom="36dp" />
 
-        <!-- 1. Hide Button -->
+        <!-- 1. Hide Button (Monochrome Accent) -->
         <Button
             android:id="@+id/hideButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
             android:text="Hide Navigation Bar"
-            android:textColor="#FFFFFF"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold"
             android:background="@drawable/bg_button_primary"
@@ -43,7 +43,7 @@
             android:layout_width="match_parent"
             android:layout_height="60dp"
             android:text="Show Navigation Bar"
-            android:textColor="#E2E8F0"
+            android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:textStyle="bold"
             android:background="@drawable/bg_button_secondary"
@@ -64,7 +64,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Shizuku &amp; System Status"
-                android:textColor="#64748B"
+                android:textColor="#A1A1AA"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="8dp" />
@@ -74,7 +74,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Waiting for Shizuku..."
-                android:textColor="#94A3B8"
+                android:textColor="#F4F4F5"
                 android:textSize="14sp"
                 android:lineSpacingExtra="4dp" />
         </LinearLayout>
@@ -99,8 +99,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="• Switch to swipe gestures before hiding.\n• Hide the gesture hint.\n• The navigation bar will reappear after restart."
-                android:textColor="#FECACA"
+                android:text="• Switch to swipe gestures before hiding.\n• Hide the gesture hint of swipe gestures.\n• The navigation bar will reappear after restart."
+                android:textColor="#E4E4E7"
                 android:textSize="13sp"
                 android:lineSpacingExtra="4dp" />
         </LinearLayout>
