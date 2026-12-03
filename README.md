@@ -11,7 +11,7 @@ NavHide is a lightweight app for disabling the navigation bar trigger area using
 
 ## How It Works
 
-NavHide uses Shizuku to execute system status bar commands. You can also run these commands with ADB instead of installing the app:
+NavHide uses Shizuku to execute system status bar commands. You can also run these commands with ADB instead of installing the app, even though it makes this process much quicker:
 
 ### Hide Navigation Bar
 ```bash
@@ -24,6 +24,8 @@ adb shell cmd statusbar send-disable-flag home recents
 adb shell cmd statusbar send-disable-flag none
 adb shell cmd statusbar disable-for-setup false
 ```
+
+These commands are used during the initial device setup, but we can cleverly use them for this purpose too.
 
 ## Important
 
